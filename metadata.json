@@ -4,8 +4,9 @@
     "uuid": "window-commander@gnikolaos.gr",
     "shell-version": [
         "49",
-        "50"
+        "50",
+        "51"
     ],
-    "version": 11,
+    "version": 12,
     "url": "https://github.com/gnikolaos/window-commander"
 }
